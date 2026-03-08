@@ -45,11 +45,6 @@ DataMentor AI is an end-to-end, full-stack chatbot application designed to act a
    ```bash
    npm start
    ```
-   > If you do not have a `start` script defined in your `package.json`, you can run the server directly:
-   ```bash
-   node server.js
-   ```
-   ```
 
 5. **Access the application:**
    Open your browser and navigate to `http://localhost:3000`.
